@@ -1,0 +1,19 @@
+{
+  "name": "splitmate",
+  "version": "2.0.0",
+  "private": true,
+  "description": "SplitMate group expense management system (React + NestJS + TypeORM + Redis + RabbitMQ)",
+  "scripts": {
+    "start": "npm --prefix backend run start:prod",
+    "dev:backend": "npm --prefix backend run start:dev",
+    "dev:notifications": "npm --prefix services/notification-service run start:dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:backend": "npm --prefix backend run build",
+    "build:notifications": "npm --prefix services/notification-service run build",
+    "build:frontend": "npm --prefix frontend run build",
+    "build": "npm run build:backend && npm run build:frontend",
+    "pm2:start": "pm2 start ecosystem.config.js --env production",
+    "pm2:stop": "pm2 stop ecosystem.config.js",
+    "test": "npm --prefix backend test"
+  }
+}
